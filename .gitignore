@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+
+# OS
+.DS_Store
+config copy.py
